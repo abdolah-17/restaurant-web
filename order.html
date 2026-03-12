@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Place an order with Noor Ember through a modern, guided checkout flow.">
+    <meta name="theme-color" content="#f6efe6">
+    <title>Noor Ember | Place Your Order</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body class="page-order">
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html" aria-label="Noor Ember home">
+                <span class="brand-mark">NE</span>
+                <span class="brand-copy">
+                    <strong>Noor Ember</strong>
+                    <small>Fire-kissed comfort dining</small>
+                </span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="site-nav" id="site-menu" data-menu>
+                <a href="index.html">Home</a>
+                <a href="categories.html">Collections</a>
+                <a href="category-foods.html">Menu</a>
+                <a href="order.html" aria-current="page">Order</a>
+                <a href="order.html" class="btn btn-primary nav-cta">Book a Table</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero" data-reveal>
+            <div class="container page-hero-layout">
+                <div class="page-hero-copy">
+                    <span class="eyebrow">Order experience</span>
+                    <h1>A cleaner checkout flow with a live order summary.</h1>
+                    <p>
+                        This page now feels deliberate: the dish is highlighted, totals update with quantity and add-ons,
+                        and the final action is clear.
+                    </p>
+                </div>
+
+                <div class="page-hero-panel">
+                    <span class="pill">Live total</span>
+                    <h2 data-order-total>$18.00</h2>
+                    <p data-order-summary-line>1 x Charred Truffle Pizza</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" data-reveal>
+            <div class="container order-layout">
+                <form class="order-form-panel" data-order-form>
+                    <div class="form-card">
+                        <div class="section-heading compact">
+                            <span class="eyebrow">Guest details</span>
+                            <h2>Complete the order</h2>
+                        </div>
+
+                        <div class="form-grid">
+                            <label class="input-group">
+                                <span>Full name</span>
+                                <input type="text" name="full-name" placeholder="Your full name" required>
+                            </label>
+
+                            <label class="input-group">
+                                <span>Phone number</span>
+                                <input type="tel" name="contact" placeholder="+966 5x xxx xxxx" required>
+                            </label>
+
+                            <label class="input-group">
+                                <span>Email</span>
+                                <input type="email" name="email" placeholder="you@example.com" required>
+                            </label>
+
+                            <label class="input-group">
+                                <span>Quantity</span>
+                                <input type="number" name="qty" value="1" min="1" max="12" required data-order-qty>
+                            </label>
+
+                            <label class="input-group full-span">
+                                <span>Delivery address</span>
+                                <textarea name="address" rows="4" placeholder="Street, district, city" required></textarea>
+                            </label>
+
+                            <label class="input-group full-span">
+                                <span>Kitchen notes</span>
+                                <textarea name="notes" rows="3" placeholder="Spice level, cutlery, gate number, or any special note"></textarea>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-card">
+                        <div class="section-heading compact">
+                            <span class="eyebrow">Add-on</span>
+                            <h2>Choose one pairing</h2>
+                        </div>
+
+                        <div class="option-grid">
+                            <label class="option-card">
+                                <input type="radio" name="add-on" value="Keep it classic" data-addon-price="0" checked>
+                                <span class="option-title">Keep it classic</span>
+                                <small>No extra charge</small>
+                            </label>
+
+                            <label class="option-card">
+                                <input type="radio" name="add-on" value="Sparkling citrus drink" data-addon-price="4">
+                                <span class="option-title">Sparkling citrus drink</span>
+                                <small>+4 USD</small>
+                            </label>
+
+                            <label class="option-card">
+                                <input type="radio" name="add-on" value="Loaded fries" data-addon-price="6">
+                                <span class="option-title">Loaded fries</span>
+                                <small>+6 USD</small>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-card">
+                        <div class="section-heading compact">
+                            <span class="eyebrow">Delivery mode</span>
+                            <h2>Pick your timing</h2>
+                        </div>
+
+                        <div class="option-grid two-columns">
+                            <label class="option-card">
+                                <input type="radio" name="delivery-speed" value="Express" data-eta="12-18 minutes" checked>
+                                <span class="option-title">Express prep</span>
+                                <small>12-18 minutes</small>
+                            </label>
+
+                            <label class="option-card">
+                                <input type="radio" name="delivery-speed" value="Scheduled" data-eta="25-35 minutes">
+                                <span class="option-title">Scheduled drop</span>
+                                <small>25-35 minutes</small>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-block" type="submit">Confirm order</button>
+                    <p class="form-feedback" data-order-feedback hidden></p>
+                </form>
+
+                <aside class="order-summary-card">
+                    <div class="order-summary-media">
+                        <img src="images/menu-pizza.jpg" alt="Selected menu item" data-order-image>
+                    </div>
+
+                    <div class="order-summary-body">
+                        <span class="pill">Selected dish</span>
+                        <h2 data-order-item>Charred Truffle Pizza</h2>
+                        <p data-order-description>Roasted mushrooms, basil oil, whipped ricotta, and peppered crust.</p>
+
+                        <div class="summary-row">
+                            <span>Unit price</span>
+                            <strong data-order-price>$18.00</strong>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Add-on</span>
+                            <strong data-order-addon>Keep it classic</strong>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>ETA</span>
+                            <strong data-order-eta>12-18 minutes</strong>
+                        </div>
+
+                        <div class="summary-total">
+                            <span>Total</span>
+                            <strong data-order-total>$18.00</strong>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <div>
+                <a class="brand footer-brand" href="index.html">
+                    <span class="brand-mark">NE</span>
+                    <span class="brand-copy">
+                        <strong>Noor Ember</strong>
+                        <small>Elevated comfort food for modern city dining.</small>
+                    </span>
+                </a>
+            </div>
+
+            <div class="footer-links">
+                <a href="categories.html">Collections</a>
+                <a href="category-foods.html">Menu</a>
+                <a href="order.html">Reservations</a>
+            </div>
+
+            <div class="footer-links">
+                <a href="tel:+966555000000">+966 55 500 0000</a>
+                <a href="mailto:hello@noorember.com">hello@noorember.com</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>Copyright <span data-current-year></span> Noor Ember. Designed to feel warm, current, and easy to use.</p>
+        </div>
+    </footer>
+</body>
+</html>

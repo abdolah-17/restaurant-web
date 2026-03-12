@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Noor Ember is a modern restaurant concept with elevated comfort food, curated categories, and quick online ordering.">
+    <meta name="theme-color" content="#f6efe6">
+    <title>Noor Ember | Modern Dining Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body class="page-home">
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html" aria-label="Noor Ember home">
+                <span class="brand-mark">NE</span>
+                <span class="brand-copy">
+                    <strong>Noor Ember</strong>
+                    <small>Fire-kissed comfort dining</small>
+                </span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="site-nav" id="site-menu" data-menu>
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="categories.html">Collections</a>
+                <a href="category-foods.html">Menu</a>
+                <a href="order.html">Order</a>
+                <a href="order.html" class="btn btn-primary nav-cta">Book a Table</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" data-reveal>
+            <div class="container hero-layout">
+                <div class="hero-copy">
+                    <span class="eyebrow">Modern plates. Warm atmosphere. Fast service.</span>
+                    <h1>Designed for late lunches, date nights, and comfort food that still feels refined.</h1>
+                    <p class="hero-text">
+                        Noor Ember blends stone-baked classics, bold sauces, and polished presentation into a restaurant
+                        experience that feels contemporary from the first scroll to the final order.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="category-foods.html">Explore Menu</a>
+                        <a class="btn btn-secondary" href="order.html">Start an Order</a>
+                    </div>
+
+                    <form class="search-card" action="category-foods.html" method="GET">
+                        <label class="sr-only" for="home-search">Search the menu</label>
+                        <input id="home-search" type="search" name="search" placeholder="Search smoky burgers, truffle pizza, momo..." required>
+                        <button class="btn btn-primary" type="submit">Search Menu</button>
+                    </form>
+
+                    <div class="quick-tags">
+                        <a href="category-foods.html?category=pizza">Stone Oven Pizza</a>
+                        <a href="category-foods.html?category=burger">Craft Burgers</a>
+                        <a href="category-foods.html?category=momo">Silk Momo</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual" data-reveal>
+                    <article class="hero-card hero-card-main">
+                        <img src="images/menu-pizza.jpg" alt="Signature truffle pizza served fresh from the oven">
+                        <div class="hero-card-body">
+                            <span class="pill">Chef Signature</span>
+                            <h2>Charred Truffle Pizza</h2>
+                            <p>Whipped ricotta, roasted mushrooms, and a black pepper crust finished with basil oil.</p>
+                        </div>
+                    </article>
+
+                    <article class="hero-card hero-card-floating top">
+                        <img src="images/menu-burger.jpg" alt="Smash burger with house sauce">
+                        <div>
+                            <strong>4.9 guest rating</strong>
+                            <p>Smash burgers and sauces made in-house daily.</p>
+                        </div>
+                    </article>
+
+                    <article class="hero-card hero-card-floating bottom">
+                        <img src="images/menu-momo.jpg" alt="Steamed momo with chili butter">
+                        <div>
+                            <strong>12 minute pickup</strong>
+                            <p>Fast kitchen flow without losing the premium feel.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" data-reveal>
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">Why it feels different</span>
+                    <h2>Every touchpoint now looks and behaves like a current restaurant brand.</h2>
+                </div>
+
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <span class="feature-index">01</span>
+                        <h3>Layered visual identity</h3>
+                        <p>Warm gradients, frosted cards, premium typography, and a bright editorial layout instead of a basic template.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-index">02</span>
+                        <h3>Smoother interactions</h3>
+                        <p>Scroll reveals, a mobile menu, active filters, and an order summary create movement without noise.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-index">03</span>
+                        <h3>Multi-page consistency</h3>
+                        <p>Home, collections, menu, and order pages now share one visual system so the project feels productized.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" data-reveal>
+            <div class="container">
+                <div class="section-heading split-heading">
+                    <div>
+                        <span class="eyebrow">Curated collections</span>
+                        <h2>Explore the categories guests return to most.</h2>
+                    </div>
+                    <a class="text-link" href="categories.html">View all collections</a>
+                </div>
+
+                <div class="category-grid">
+                    <a class="category-card" href="category-foods.html?category=pizza">
+                        <img src="images/pizza.jpg" alt="Wood-fired pizza collection">
+                        <div class="category-card-body">
+                            <span class="pill pill-soft">Best Seller</span>
+                            <h3>Stone Oven Pizza</h3>
+                            <p>Light crusts, bright toppings, and a finish that feels upscale rather than heavy.</p>
+                        </div>
+                    </a>
+
+                    <a class="category-card" href="category-foods.html?category=burger">
+                        <img src="images/burger.jpg" alt="Craft burger collection">
+                        <div class="category-card-body">
+                            <span class="pill pill-soft">Crowd Favorite</span>
+                            <h3>Craft Burgers</h3>
+                            <p>Stacked with house sauces, crispy textures, and a clean presentation that photographs well.</p>
+                        </div>
+                    </a>
+
+                    <a class="category-card" href="category-foods.html?category=momo">
+                        <img src="images/momo.jpg" alt="Momo collection">
+                        <div class="category-card-body">
+                            <span class="pill pill-soft">Chef Pick</span>
+                            <h3>Silk Momo</h3>
+                            <p>Hand-folded bites with butter glaze, spice contrast, and a lighter modern plating style.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="menu-preview" data-reveal>
+            <div class="container">
+                <div class="section-heading split-heading">
+                    <div>
+                        <span class="eyebrow">Signature menu</span>
+                        <h2>A tighter menu, stronger naming, and more premium presentation.</h2>
+                    </div>
+                    <a class="text-link" href="category-foods.html">Browse full menu</a>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="dish-card">
+                        <img class="dish-card-image" src="images/menu-pizza.jpg" alt="Charred Truffle Pizza">
+                        <div class="dish-card-body">
+                            <div class="dish-card-meta">
+                                <span class="pill">Pizza</span>
+                                <span>18 USD</span>
+                            </div>
+                            <h3>Charred Truffle Pizza</h3>
+                            <p>Roasted mushrooms, black pepper crust, and basil oil with a clean finish.</p>
+                            <a class="dish-link" href="order.html?item=Charred%20Truffle%20Pizza&price=18&image=images/menu-pizza.jpg">Order this dish</a>
+                        </div>
+                    </article>
+
+                    <article class="dish-card">
+                        <img class="dish-card-image" src="images/menu-burger.jpg" alt="Midnight Smash Burger">
+                        <div class="dish-card-body">
+                            <div class="dish-card-meta">
+                                <span class="pill">Burger</span>
+                                <span>14 USD</span>
+                            </div>
+                            <h3>Midnight Smash Burger</h3>
+                            <p>Double sear patties, smoked cheddar, pickled onions, and ember sauce.</p>
+                            <a class="dish-link" href="order.html?item=Midnight%20Smash%20Burger&price=14&image=images/menu-burger.jpg">Order this dish</a>
+                        </div>
+                    </article>
+
+                    <article class="dish-card">
+                        <img class="dish-card-image" src="images/menu-momo.jpg" alt="Chili Butter Momo">
+                        <div class="dish-card-body">
+                            <div class="dish-card-meta">
+                                <span class="pill">Momo</span>
+                                <span>12 USD</span>
+                            </div>
+                            <h3>Chili Butter Momo</h3>
+                            <p>Soft folds glazed in chili butter with lemon herbs and sesame crunch.</p>
+                            <a class="dish-link" href="order.html?item=Chili%20Butter%20Momo&price=12&image=images/menu-momo.jpg">Order this dish</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" data-reveal>
+            <div class="container story-layout">
+                <div class="story-copy">
+                    <span class="eyebrow">Atmosphere and speed</span>
+                    <h2>The redesign gives the brand more confidence without making the experience heavy.</h2>
+                    <p>
+                        The visual tone is brighter, more editorial, and more responsive. Cards float. Sections breathe.
+                        Ordering feels guided instead of improvised. That makes the whole project feel closer to a polished launch-ready restaurant site.
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <strong data-counter="12">12</strong>
+                        <span>minute average pickup</span>
+                    </article>
+                    <article class="stat-card">
+                        <strong data-counter="24">24</strong>
+                        <span>signature combinations</span>
+                    </article>
+                    <article class="stat-card">
+                        <strong data-counter="98" data-suffix="%">98%</strong>
+                        <span>repeat guest satisfaction</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <div>
+                <a class="brand footer-brand" href="index.html">
+                    <span class="brand-mark">NE</span>
+                    <span class="brand-copy">
+                        <strong>Noor Ember</strong>
+                        <small>Elevated comfort food for modern city dining.</small>
+                    </span>
+                </a>
+            </div>
+
+            <div class="footer-links">
+                <a href="categories.html">Collections</a>
+                <a href="category-foods.html">Menu</a>
+                <a href="order.html">Reservations</a>
+            </div>
+
+            <div class="footer-links">
+                <a href="tel:+966555000000">+966 55 500 0000</a>
+                <a href="mailto:hello@noorember.com">hello@noorember.com</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>Copyright <span data-current-year></span> Noor Ember. Designed to feel warm, current, and easy to use.</p>
+        </div>
+    </footer>
+</body>
+</html>

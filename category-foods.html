@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Noor Ember's interactive menu with category filters and a faster ordering flow.">
+    <meta name="theme-color" content="#f6efe6">
+    <title>Noor Ember | Interactive Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body class="page-menu">
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html" aria-label="Noor Ember home">
+                <span class="brand-mark">NE</span>
+                <span class="brand-copy">
+                    <strong>Noor Ember</strong>
+                    <small>Fire-kissed comfort dining</small>
+                </span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="site-nav" id="site-menu" data-menu>
+                <a href="index.html">Home</a>
+                <a href="categories.html">Collections</a>
+                <a href="category-foods.html" aria-current="page">Menu</a>
+                <a href="order.html">Order</a>
+                <a href="order.html" class="btn btn-primary nav-cta">Book a Table</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero" data-reveal>
+            <div class="container page-hero-layout">
+                <div class="page-hero-copy">
+                    <span class="eyebrow">Interactive menu</span>
+                    <h1>Find what you want faster, then move straight into ordering.</h1>
+                    <p id="menu-context">
+                        Use the category chips below or search from the homepage to focus the menu instantly.
+                    </p>
+                </div>
+
+                <form class="menu-search" action="category-foods.html" method="GET">
+                    <label class="sr-only" for="menu-search-input">Search the menu</label>
+                    <input id="menu-search-input" type="search" name="search" placeholder="Search burgers, pizza, momo..." data-menu-search-input>
+                    <button class="btn btn-primary" type="submit">Search</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="section" data-reveal>
+            <div class="container">
+                <div class="filter-row">
+                    <button class="filter-chip is-active" type="button" data-filter-btn data-filter="all">All dishes</button>
+                    <button class="filter-chip" type="button" data-filter-btn data-filter="pizza">Pizza</button>
+                    <button class="filter-chip" type="button" data-filter-btn data-filter="burger">Burgers</button>
+                    <button class="filter-chip" type="button" data-filter-btn data-filter="momo">Momo</button>
+                </div>
+
+                <div class="menu-grid" data-menu-grid>
+                    <article class="dish-card" data-category="pizza" data-name="Charred Truffle Pizza">
+                        <img class="dish-card-image" src="images/menu-pizza.jpg" alt="Charred Truffle Pizza">
+                        <div class="dish-card-body">
+                            <div class="dish-card-meta">
+                                <span class="pill">Pizza</span>
+                                <span>18 USD</span>
+                            </div>
+                            <h3>Charred Truffle Pizza</h3>
+                            <p>Roasted mushrooms, basil oil, whipped ricotta, and peppered crust.</p>
+                            <a class="dish-link" href="order.html?item=Charred%20Truffle%20Pizza&price=18&image=images/menu-pizza.jpg">Order this dish</a>
+                        </div>
+                    </article>
+
+                    <article class="dish-card" data-category="pizza" data-name="Citrus Burrata Pizza">
+                        <img class="dish-card-image" src="images/menu-pizza.jpg" alt="Citrus Burrata Pizza">
+                        <div class="dish-card-body">
+                            <div class="dish-card-meta">
+                                <span class="pill">Pizza</span>
+                                <span>17 USD</span>
+                            </div>
+                            <h3>Citrus Burrata Pizza</h3>
+                            <p>Bright tomato base, burrata finish, arugula, and a subtle chili honey edge.</p>
+                            <a class="dish-link" href="order.html?item=Citrus%20Burrata%20Pizza&price=17&image=images/menu-pizza.jpg">Order this dish</a>
+                        </div>
+                    </article>
+
+                    <article class="dish-card" data-category="burger" data-name="Midnight Smash Burger">
+                        <img class="dish-card-image" src="images/menu-burger.jpg" alt="Midnight Smash Burger">
+                        <div class="dish-card-body">
+                            <div class="dish-card-meta">
+                                <span class="pill">Burger</span>
+                                <span>14 USD</span>
+                            </div>
+                            <h3>Midnight Smash Burger</h3>
+                            <p>Double sear patties, smoked cheddar, ember sauce, and crisp onions.</p>
+                            <a class="dish-link" href="order.html?item=Midnight%20Smash%20Burger&price=14&image=images/menu-burger.jpg">Order this dish</a>
+                        </div>
+                    </article>
+
+                    <article class="dish-card" data-category="burger" data-name="Maple Pepper Burger">
+                        <img class="dish-card-image" src="images/menu-burger.jpg" alt="Maple Pepper Burger">
+                        <div class="dish-card-body">
+                            <div class="dish-card-meta">
+                                <span class="pill">Burger</span>
+                                <span>15 USD</span>
+                            </div>
+                            <h3>Maple Pepper Burger</h3>
+                            <p>Caramelized onions, black pepper glaze, lettuce crunch, and soft brioche.</p>
+                            <a class="dish-link" href="order.html?item=Maple%20Pepper%20Burger&price=15&image=images/menu-burger.jpg">Order this dish</a>
+                        </div>
+                    </article>
+
+                    <article class="dish-card" data-category="momo" data-name="Chili Butter Momo">
+                        <img class="dish-card-image" src="images/menu-momo.jpg" alt="Chili Butter Momo">
+                        <div class="dish-card-body">
+                            <div class="dish-card-meta">
+                                <span class="pill">Momo</span>
+                                <span>12 USD</span>
+                            </div>
+                            <h3>Chili Butter Momo</h3>
+                            <p>Soft folds glazed in chili butter with toasted sesame and citrus herbs.</p>
+                            <a class="dish-link" href="order.html?item=Chili%20Butter%20Momo&price=12&image=images/menu-momo.jpg">Order this dish</a>
+                        </div>
+                    </article>
+
+                    <article class="dish-card" data-category="momo" data-name="Saffron Chicken Momo">
+                        <img class="dish-card-image" src="images/menu-momo.jpg" alt="Saffron Chicken Momo">
+                        <div class="dish-card-body">
+                            <div class="dish-card-meta">
+                                <span class="pill">Momo</span>
+                                <span>13 USD</span>
+                            </div>
+                            <h3>Saffron Chicken Momo</h3>
+                            <p>Fragrant filling, silky wrap, and a cooling yogurt-mint finish.</p>
+                            <a class="dish-link" href="order.html?item=Saffron%20Chicken%20Momo&price=13&image=images/menu-momo.jpg">Order this dish</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="empty-state" data-menu-empty hidden>
+                    <h2>No dishes match that search yet.</h2>
+                    <p>Try another keyword or switch back to all dishes.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <div>
+                <a class="brand footer-brand" href="index.html">
+                    <span class="brand-mark">NE</span>
+                    <span class="brand-copy">
+                        <strong>Noor Ember</strong>
+                        <small>Elevated comfort food for modern city dining.</small>
+                    </span>
+                </a>
+            </div>
+
+            <div class="footer-links">
+                <a href="categories.html">Collections</a>
+                <a href="category-foods.html">Menu</a>
+                <a href="order.html">Reservations</a>
+            </div>
+
+            <div class="footer-links">
+                <a href="tel:+966555000000">+966 55 500 0000</a>
+                <a href="mailto:hello@noorember.com">hello@noorember.com</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>Copyright <span data-current-year></span> Noor Ember. Designed to feel warm, current, and easy to use.</p>
+        </div>
+    </footer>
+</body>
+</html>
